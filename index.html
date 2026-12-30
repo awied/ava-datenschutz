@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Datenschutzerklärung für Ava</title>
+<style>
+:root {color-scheme:light dark;font:112.5%/1.6 system-ui,sans-serif}
+body {max-width:65ch;margin:0 auto;padding:clamp(1rem,5vw,4rem) 1.25rem 5rem;overflow-wrap:anywhere}
+h1,h2 {line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+h1 {font-size:clamp(1.8rem,5vw,2.4rem)}
+h2 {font-size:1.3rem;margin:2.1rem 0 .75rem}
+h1+p {color:light-dark(#395868,#acd1dc);font-size:.92rem}
+</style>
+<main>
+<h1>Datenschutzerklärung für Ava</h1>
+<p>Stand 30. Dezember 2026 · Private iPhone-Version ab Build 45</p>
+<p>Ava verbindet dein iPhone mit deinem selbst verwalteten Server. Du entscheidest, welche Funktionen und Zugänge du einrichtest. Diese Erklärung beschreibt die private Installation. Für den Betrieb und die Verwaltung der gespeicherten Daten ist die Person verantwortlich, die den Server betreibt.</p>
+<h2>Gespräche, Apps und Cortex</h2>
+<p>Dein Server verarbeitet Nachrichten, Dateien, Fotos, App-Inhalte, Einstellungen und technische Verbindungsdaten. Er speichert Gespräche und strukturierte Einträge, damit du sie später weiterverwenden kannst. Cortex ist Avas Gedächtnis. Aus Gesprächen können Erinnerungen, Korrekturen und Themen für spätere Gespräche entstehen. Auch im Hintergrund kann der Server Informationen auswerten, um Zusammenhänge zu erkennen und Beiträge vorzubereiten.</p>
+<h2>KI, Sprache und Kamera</h2>
+<p>Bei der Websuche können Suchbegriffe an Perplexity gehen. Für Antworten und vorbereitete Beiträge können deine Eingaben, ausgewählte Anhänge, passende Erinnerungen, App-Daten und freigegebene Ortsangaben an OpenAI gelangen. Je nach Serverkonfiguration kann die Verarbeitung auch über OpenRouter und den dort gewählten Modellanbieter laufen. Bei Sprachgesprächen erhält OpenAI Ton und bei eingeschalteter Kamera auch Bilder. Für Diktate nutzt Ava die Spracherkennung des iPhones.</p>
+<p>Mit eingeschalteter automatischer Aufnahme speichert Ava beim Teilen der Kamera standardmäßig Video und beide Stimmen zuerst auf dem iPhone und anschließend auf dem Server. Du kannst die Aufnahme stoppen und unter „Einstellungen“ die Automatik ausschalten. Hol vorher die Zustimmung aller Beteiligten ein. Gesonderte Videokopien können im Objektspeicher von Amazon Web Services liegen.</p>
+<h2>Standort und Wege</h2>
+<p>Mit deiner iOS-Freigabe nutzt Ava den aktuellen Standort unter anderem für Karten, Wetter, Ortsnamen, Suchen und Gespräche. Dabei können je nach Funktion Apple, OpenStreetMap (Nominatim), Google und die genannten KI-Anbieter Ortsangaben erhalten. Du kannst den Zugriff in den iOS-Einstellungen ändern.</p>
+<p>„Standortverlauf aufzeichnen“ speichert zusätzlich genaue Koordinaten, Zeiten und Messgenauigkeit auf deinem Server. Das iPhone kann beim Öffnen, bei größeren Ortswechseln und Aufenthalten Daten melden, mit der Freigabe „Immer“ auch im Hintergrund. Der Verlauf ist lückenhaft. Nur mit der zusätzlichen Freigabe für Gespräche können die KI-Anbieter erfahren, an wie vielen Tagen in den vorigen 90 Tagen du in der Nähe warst und an wie vielen Tagen Aufenthalte erfasst wurden.</p>
+<h2>Apple Health</h2>
+<p>Wenn du den Abgleich aktivierst, liest Ava mit deiner Erlaubnis Trainings und Ruhepuls der letzten 28 Kalendertage einschließlich heute, auch von deiner Apple Watch. Dein Server erhält Kennung, Zeitraum, Gerätekategorie soweit bekannt, Trainingsart und Dauer oder den Ruhepuls. Er berechnet die Zahl deiner Trainingstage und den mittleren Ruhepuls. Ava schreibt nichts in Apple Health.</p>
+<p>Die Daten aus dieser Schnittstelle dienen nur deiner persönlichen Fitnessübersicht. Sie gelangen weder in Cortex noch in KI-Anfragen, Modelltraining, Werbung oder Einkaufsprofile. Die App speichert diese Gesundheitsdaten nicht in iCloud. Meldet Apple Health eine Löschung, übermittelt Ava die Kennung. Der ursprüngliche Eintrag bleibt im Serverarchiv, zählt nach erfolgreichem Abgleich aber nicht mehr für die Übersicht. Nicht jede Löschung ist beim nächsten Öffnen noch abrufbar.</p>
+<h2>Betrieb und weitere Dienste</h2>
+<p>Die Verbindung nutzt HTTPS über ein privates Netzwerk mit Tailscale. Der Zugangsschlüssel liegt im Schlüsselbund. Der Server bei Hetzner führt Betriebsprotokolle, etwa über Fehler, Zeitpunkte und Nutzung. Für aktivierte Mitteilungen verarbeitet Apple eine Gerätekennung für die Zustellung. Bei verbundenen Diensten wie E-Mail, Websuche oder Kalender können die jeweils benötigten Suchbegriffe, Inhalte und Kontodaten an die eingebundenen Dienste und ihre Vermittler wie Composio gelangen. Die Daten werden weder verkauft noch zur Werbeverfolgung genutzt. Der Betreiber muss bei eingebundenen Dienstleistern mindestens den hier beschriebenen Schutz sicherstellen.</p>
+<h2>Aufbewahrung und Sicherung</h2>
+<p>Gespräche, Cortex, Dateien, Wege und Gesundheitsdaten bleiben auf dem Server grundsätzlich ohne feste Löschfrist erhalten. Die tägliche Datenbanksicherung wird vor der Übertragung an Amazon S3 verschlüsselt. Der Wiederherstellungsschlüssel wird getrennt verwahrt. Sicherungen können frühere Stände enthalten. Das Entfernen eines Anhangs aus einem Entwurf löscht keine bereits übertragene Datei.</p>
+<p>Dein iPhone hält noch nicht gesendete Orte für einen erneuten Versuch vor. Für die Wiederherstellung bewahrt es bestätigte Orte und Kennungen gemeldeter Löschungen geschützt und ohne Gerätesicherung auf. Nach 14 Tagen entfernt der nächste erfolgreiche Abgleich ältere Einträge. Nach einer Wiederherstellung kann die Frist neu beginnen. Bei einer Pause oder einer unterbrochenen Verbindung kann die lokale Aufbewahrung länger dauern.</p>
+<h2>Einwilligung, Auskunft und Löschung</h2>
+<p>Unter „Einstellungen → Datenschutz“ kannst du die KI-Nutzung in der App beenden. Das schließt die App-Sitzung und pausiert die beiden Aufzeichnungen. Bereits laufende Serveraufträge und separat eingerichtete Hintergrunddienste bleiben davon unberührt. Unter „Einstellungen → Wege und Gesundheit“ kannst du die Aufzeichnungen getrennt pausieren und die Nutzung von Aufenthalten in Gesprächen ausschalten. Die Leserechte für Trainings und Ruhepuls änderst du in Apple Health. Beim erneuten Aktivieren können Daten der Pause innerhalb der letzten 28 Tage und vorgemerkte Orte übertragen werden. Eine Pause löscht keine bereits übertragenen Daten.</p>
+<p>Für Auskunft, Berichtigung, Löschung einschließlich vorhandener Kopien oder einen Stopp der serverseitigen Verarbeitung nutze den privaten Kontakt zur Person, die dir den Serverzugang eingerichtet hat. Wenn du den Server selbst betreibst, verwaltest du diese Vorgänge direkt in deiner Serveradministration. Beziehe dabei Archive, Sicherungen und angeschlossene Dienste ein. Teile keine Gesundheitsdaten, Zugangsschlüssel oder privaten Inhalte auf öffentlichen Seiten.</p>
+</main>
+</html>
